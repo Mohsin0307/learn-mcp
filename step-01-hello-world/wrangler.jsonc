@@ -1,0 +1,11 @@
+{
+  // The Worker's name. Each step has its own Worker, so older steps stay live.
+  "name": "learn-mcp-step-01",
+  "main": "src/index.ts",
+  // Set to the day this step was created. Node.js compatibility is on by
+  // default for dates from 2026-08-04, so no compatibility flag is needed.
+  "compatibility_date": "2026-12-10",
+  "observability": {
+    "enabled": true
+  }
+}
