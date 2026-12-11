@@ -1,0 +1,6 @@
+# Local-only values go in .dev.vars, which git ignores.
+# Step 2 needs no secrets: the KV binding is set in wrangler.jsonc, not here.
+# This file is only a placeholder, so the habit stays. Copy it to .dev.vars
+# when a later step needs a value.
+#
+# EXAMPLE_VALUE=replace-me

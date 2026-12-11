@@ -1,0 +1,20 @@
+{
+	// The Worker's name. Each step has its own Worker, so older steps stay live.
+	"name": "learn-mcp-step-02",
+	"main": "src/index.ts",
+	// Set to the day this step was created. Node.js compatibility is on by
+	// default for dates from 2026-08-04, so no compatibility flag is needed.
+	"compatibility_date": "2026-12-10",
+	"observability": {
+		"enabled": true
+	},
+	// Workers KV, where the notes live. Every copy of the Worker can read
+	// this store, which is why notes survive between tool calls.
+	"kv_namespaces": [
+		
+		{
+			"binding": "NOTES",
+			"id": "91089336a71b49f39cccaa8ee22f2c6d"
+		}
+	]
+}
